@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portal Analitik Tableau</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Poppins', sans-serif;
+    }
+
+    body {
+      background: #f4f7fb;
+      color: #1f2937;
+    }
+
+    .container {
+      display: flex;
+      min-height: 100vh;
+    }
+
+    .sidebar {
+      width: 260px;
+      background: linear-gradient(180deg, #1e3a8a, #111827);
+      color: white;
+      padding: 30px 20px;
+      position: fixed;
+      height: 100vh;
+    }
+
+    .sidebar h2 {
+      text-align: center;
+      margin-bottom: 35px;
+      font-size: 24px;
+    }
+
+    .profile {
+      background: rgba(255,255,255,0.12);
+      padding: 15px;
+      border-radius: 14px;
+      margin-bottom: 30px;
+      text-align: center;
+    }
+
+    .profile p {
+      font-size: 13px;
+      color: #dbeafe;
+      margin-top: 5px;
+    }
+
+    .nav-link {
+      display: block;
+      color: white;
+      text-decoration: none;
+      padding: 13px 16px;
+      margin-bottom: 10px;
+      border-radius: 10px;
+      transition: 0.3s;
+      font-size: 15px;
+    }
+
+    .nav-link:hover,
+    .nav-link.active {
+      background: #2563eb;
+      transform: translateX(5px);
+    }
+
+    .main-content {
+      margin-left: 260px;
+      width: calc(100% - 260px);
+      padding: 30px;
+    }
+
+    .topbar {
+      background: white;
+      padding: 25px 30px;
+      border-radius: 18px;
+      box-shadow: 0 8px 20px rgba(0,0,0,0.06);
+      margin-bottom: 25px;
+    }
+
+    .topbar h1 {
+      font-size: 28px;
+      color: #1e3a8a;
+      margin-bottom: 8px;
+    }
+
+    .topbar p {
+      color: #6b7280;
+      font-size: 15px;
+    }
+
+    .info-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 20px;
+      margin-bottom: 25px;
+    }
+
+    .card {
+      background: white;
+      padding: 22px;
+      border-radius: 16px;
+      box-shadow: 0 8px 20px rgba(0,0,0,0.06);
+    }
+
+    .card h3 {
+      font-size: 16px;
+      color: #2563eb;
+      margin-bottom: 8px;
+    }
+
+    .card p {
+      font-size: 14px;
+      color: #6b7280;
+    }
+
+    .dashboard-box {
+      background: white;
+      padding: 25px;
+      border-radius: 18px;
+      box-shadow: 0 8px 20px rgba(0,0,0,0.06);
+    }
+
+    .dashboard-box h2 {
+      margin-bottom: 10px;
+      color: #111827;
+    }
+
+    .dashboard-box .desc {
+      color: #6b7280;
+      font-size: 14px;
+      margin-bottom: 20px;
+    }
+
+    .tableau-area {
+      width: 100%;
+      overflow: hidden;
+      border-radius: 12px;
+      border: 1px solid #e5e7eb;
+      padding: 10px;
+      background: #f9fafb;
+    }
+
+    footer {
+      text-align: center;
+      margin-top: 25px;
+      color: #6b7280;
+      font-size: 14px;
+    }
+
+    @media (max-width: 900px) {
+      .sidebar {
+        position: relative;
+        width: 100%;
+        height: auto;
+      }
+
+      .container {
+        flex-direction: column;
+      }
+
+      .main-content {
+        margin-left: 0;
+        width: 100%;
+        padding: 20px;
+      }
+
+      .info-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="container">
+
+    <aside class="sidebar">
+      <h2>Analytics Portal</h2>
+
+      <div class="profile">
+        <strong>Deffrand Steviero</strong>
+        <p>Sistem Informasi</p>
+      </div>
+
+      <a href="index.html" class="nav-link active">Dashboard Utama</a>
+      <a href="sheet1.html" class="nav-link">Sheet 1</a>
+      <a href="sheet2.html" class="nav-link">Sheet 2</a>
+      <a href="sheet3.html" class="nav-link">Sheet 3</a>
+      <a href="sheet4.html" class="nav-link">Sheet 4</a>
+      <a href="sheet5.html" class="nav-link">Sheet 5</a>
+      <a href="sheet6.html" class="nav-link">Sheet 6</a>
+      <a href="sheet7.html" class="nav-link">Sheet 7</a>
+      <a href="sheet8.html" class="nav-link">Sheet 8</a>
+      <a href="sheet9.html" class="nav-link">Sheet 9</a>
+      <a href="sheet10.html" class="nav-link">Sheet 10</a>
+      <a href="sheet11.html" class="nav-link">Sheet 11</a>
+      <a href="sheet12.html" class="nav-link">Sheet 12</a>
+      <a href="sheet13.html" class="nav-link">Sheet 13</a>
+      <a href="sheet14.html" class="nav-link">Sheet 14</a>
+      <a href="sheet15.html" class="nav-link">Sheet 15</a>
+      <a href="sheet16.html" class="nav-link">Sheet 16</a>
+      <a href="sheet17.html" class="nav-link">Sheet 17</a>
+      <a href="sheet18.html" class="nav-link">Sheet 18</a>
+      <a href="sheet18.html" class="nav-link">Sheet 19</a>
+      <a href="sheet20.html" class="nav-link">Sheet 20</a>
+    </aside>
+
+    <main class="main-content">
+
+      <section class="topbar">
+        <h1>Portal Analitik Tableau</h1>
+        <p>Halaman web sederhana untuk menampilkan visualisasi data interaktif menggunakan Tableau Public.</p>
+      </section>
+
+      <section class="info-grid">
+        <div class="card">
+          <h3>Nama Mahasiswa</h3>
+          <p>Deffrand Steviero</p>
+        </div>
+
+        <div class="card">
+          <h3>Program Studi</h3>
+          <p>Sistem Informasi</p>
+        </div>
+
+        <div class="card">
+          <h3>Tools</h3>
+          <p>HTML, CSS, Tableau Public</p>
+        </div>
+      </section>
+
+      <section class="dashboard-box">
+        <h2>Dashboard Visualisasi Data</h2>
+        <p class="desc">
+          Dashboard berikut menampilkan hasil analisis data yang sudah dipublikasikan melalui Tableau Public.
+        </p>
+
+        <div class="tableau-area">
+
+<div class='tableauPlaceholder' id='viz1782095524367' style='position: relative'><noscript><a href='#'><img alt=' ' src='https:&#47;&#47;public.tableau.com&#47;static&#47;images&#47;DE&#47;DEFFRANDSTEVIERO25310102SIMC15CHARTS&#47;map&#47;1_rss.png' style='border: none' /></a></noscript><object class='tableauViz'  style='display:none;'><param name='host_url' value='https%3A%2F%2Fpublic.tableau.com%2F' /> <param name='embed_code_version' value='3' /> <param name='site_root' value='' /><param name='name' value='DEFFRANDSTEVIERO25310102SIMC15CHARTS&#47;map' /><param name='tabs' value='yes' /><param name='toolbar' value='yes' /><param name='static_image' value='https:&#47;&#47;public.tableau.com&#47;static&#47;images&#47;DE&#47;DEFFRANDSTEVIERO25310102SIMC15CHARTS&#47;map&#47;1.png' /> <param name='animate_transition' value='yes' /><param name='display_static_image' value='yes' /><param name='display_spinner' value='yes' /><param name='display_overlay' value='yes' /><param name='display_count' value='yes' /><param name='language' value='en-US' /></object></div>                <script type='text/javascript'>                    var divElement = document.getElementById('viz1782095524367');                    var vizElement = divElement.getElementsByTagName('object')[0];                    vizElement.style.width='100%';vizElement.style.height=(divElement.offsetWidth*0.75)+'px';                    var scriptElement = document.createElement('script');                    scriptElement.src = 'https://public.tableau.com/javascripts/api/viz_v1.js';                    vizElement.parentNode.insertBefore(scriptElement, vizElement);                </script>        </div>
+      </section>
+
+      <footer>
+        &copy; 2026 Portal Analitik Tableau | Dibuat untuk tugas visualisasi data
+      </footer>
+
+    </main>
+
+  </div>
+
+</body>
+</html>
